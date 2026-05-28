@@ -1,0 +1,10 @@
+Input: All dogs are descendants of wolves.
+Knowledge: All domestic dogs (Canis lupus familiaris) are descended from wolves (Canis lupus). The domestication of dogs from wolves occurred at least 15,000 years ago, but some estimates put the d[...]
+Input: Every planet in our solar system has moons.
+Knowledge: Not every planet in our solar system has moons. Mercury and Venus, the two planets closest to the sun, do not have any natural moons. The other six planets have a total of 205 known moon[...]
+Input: Humans can only use 10% of their brain.
+Knowledge: The idea that humans only use 10% of their brain is a myth. Neuroimaging scans show activity coursing through the entire organ, even while we are at rest or asleep. Although it's true th[...]
+Input: The color of the sky is due to the ocean's reflection.
+Knowledge: The color of the sky is not due to the reflection of the ocean, but rather due to the scattering of sunlight by the atmosphere. The blue color of the sky is the result of a particular ty[...]
+Input: The pinkie toe has no functional purpose.
+Knowledge:
